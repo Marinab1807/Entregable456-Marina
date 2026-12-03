@@ -17,5 +17,104 @@ header {
     text-align: center;
     padding: 35px 20px;
     border-bottom: 4px solid #c49a5a;
+}
 
+header h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #dfc9a8;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.contenedor {
+    max-width: 1450px;
+    margin: 35px auto;
+    padding: 0 25px;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+
+    align-items: start;
+}
+
+.menu {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+
+    box-shadow: 0 5px 20px rgba(48, 37, 31, 0.08);
+
+    border: 1px solid #e8e0d6;
+}
+
+.menu h2 {
+    color: #30251f;
+    font-size: 27px;
+    margin-bottom: 25px;
+
+    padding-bottom: 15px;
+    border-bottom: 2px solid #c49a5a;
+}
+
+.categoria {
+    margin-bottom: 40px;
+}
+
+.categoria h3 {
+    color: #594334;
+    font-size: 21px;
+    margin-bottom: 20px;
+
+    padding-left: 12px;
+    border-left: 4px solid #c49a5a;
+}
+
+.opciones {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.plato {
+    background-color: #fffdf9;
+
+    border: 2px solid #eee6dc;
+    border-radius: 12px;
+
+    padding: 10px;
+
+    cursor: pointer;
+    text-align: center;
+
+    transition: all 0.25s ease;
+
+    font-family: inherit;
+    color: #30251f;
+}
+
+.plato:hover {
+    transform: translateY(-5px);
+
+    border-color: #c49a5a;
+
+    box-shadow: 0 6px 15px rgba(48, 37, 31, 0.12);
+}
+
+.plato img {
+    width: 100%;
+    height: 145px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+
+    margin-bottom: 12px;
 }
