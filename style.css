@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f5f2ed;
+    color: #333;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #30251f;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 4px solid #c49a5a;
+
+}
