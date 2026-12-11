@@ -19,6 +19,8 @@ export class Dish {
         tarjeta.appendChild(imagen);
         tarjeta.appendChild(nombre);
 
+        this.element = tarjeta;
+
         return tarjeta;
     }
 
