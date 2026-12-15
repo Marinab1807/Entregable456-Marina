@@ -4,6 +4,7 @@ export class Dish {
         this.number = number;
         this.name = name;
         this.image = image;
+        this.element = null;
     }
 
     createElement() {
@@ -12,6 +13,7 @@ export class Dish {
 
         let imagen = document.createElement("img");
         imagen.src = this.image;
+        imagen.alt = this.name;
 
         let nombre = document.createElement("p");
         nombre.textContent = this.name;
@@ -25,6 +27,12 @@ export class Dish {
     }
 
     select(seleccionado) {
-        this.element.classList.toggle("seleccionado", seleccionado);
+        if (this.element !== null) {
+            if (seleccionado) {
+                this.element.classList.add("seleccionado");
+            } else {
+                this.element.classList.remove("seleccionado");
+            }
+        }
     }
 }

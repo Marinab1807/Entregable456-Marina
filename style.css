@@ -111,7 +111,6 @@ header p {
 .plato:hover {
     transform: translateY(-5px);
     border-color: #c49a5a;
-    box-shadow: 0 6px 15px rgba(48, 37, 31, 0.12);
 }
 
 .plato img {
@@ -180,8 +179,7 @@ header p {
     display: flex;
     flex-direction: column;
     gap: 6px;
-    border: 3px solid green;
-    background-color: lightgreen;
+    min-height: 42px;
 }
 
 .seleccionados p {

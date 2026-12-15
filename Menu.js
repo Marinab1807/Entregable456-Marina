@@ -1,4 +1,4 @@
-import { Dish } from "./Dish";
+import { Dish } from "./Dish.js";
 export class Menu {
     constructor() {
 
@@ -26,17 +26,17 @@ export class Menu {
     createDishes() {
         for (let i = 1; i <= 10; i++) {
             this.allDishes.plato.push(
-                new Dish("plato", i, "Plato" + i, "img/comida" + i + ".png")
+                new Dish("plato", i, "Plato" + i, "imgMenu/comida" + i + ".png")
             );
 
-            this.dishes.postre.push(
-                new Dish("postre", i, "Postre" + i, "img/postre" + i + ".png")
+            this.allDishes.postre.push(
+                new Dish("postre", i, "Postre" + i, "imgMenu/postre" + i + ".png")
             );
         }
 
         for (let i = 1; i <= 5; i++) {
             this.allDishes.bebida.push(
-                new Dish("bebida", i, "Bebida" + i, "img/bebida" + i + ".png")
+                new Dish("bebida", i, "Bebida " + i, "imgMenu/bebida" + i + ".png")
             );
         }
     }
@@ -66,20 +66,15 @@ export class Menu {
     }
 
     isComplete() {
-        if (
-            this.chosenDishes.plato !== null &&
+        return this.chosenDishes.plato !== null &&
             this.chosenDishes.postre !== null &&
             this.chosenDishes.bebida !== null
-        ) {
-            return true;
-        } else {
-            return false;
-        }
+
 
     }
 
     saveMenu() {
-        if (this.isComplete) {
+        if (this.isComplete()) {
             let datos = {
                 plato: this.chosenDishes.plato.number,
                 postre: this.chosenDishes.postre.number,
@@ -88,9 +83,9 @@ export class Menu {
 
             localStorage.setItem("menu", JSON.stringify(datos));
             return true;
-        } else {
-            return false;
         }
+        return false;
+
     }
 
     loadMenu() {
