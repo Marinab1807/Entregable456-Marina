@@ -15,11 +15,6 @@ let menuBebidas = document.getElementById("menu-bebidas");
 let mensaje = document.getElementById("mensaje");
 let contador = document.getElementById("contador");
 
-// console.log("Todos los platos:", menu.allDishes.plato);
-// console.log("Platos que se muestran:", menu.dishes.plato);
-// console.log("Todos los postres:", menu.allDishes.postre);
-// console.log("Todas las bebidas:", menu.allDishes.bebida);
-
 function mostrarPlatos() {
     platos.innerHTML = "";
     postres.innerHTML = "";
