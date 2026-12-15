@@ -20,7 +20,6 @@ function mostrarPlatos() {
     postres.innerHTML = "";
     bebidas.innerHTML = "";
 
-    // Mostramos los platos principales
     menu.dishes.plato.forEach(function (plato) {
         let tarjeta = plato.createElement();
 
@@ -31,7 +30,6 @@ function mostrarPlatos() {
         platos.appendChild(tarjeta);
     });
 
-    // Mostramos los postres
     menu.dishes.postre.forEach(function (postre) {
         let tarjeta = postre.createElement();
 
@@ -42,7 +40,6 @@ function mostrarPlatos() {
         postres.appendChild(tarjeta);
     });
 
-    // Mostramos las bebidas
     menu.dishes.bebida.forEach(function (bebida) {
         let tarjeta = bebida.createElement();
 
@@ -106,22 +103,61 @@ function actualizarSeleccion() {
 
 
 function mostrarMenu() {
+
+    menuPrincipales.innerHTML = "";
+
     if (menu.chosenDishes.plato !== null) {
-        menuPrincipales.textContent = menu.chosenDishes.plato.name;
+
+        let imagen = document.createElement("img");
+        imagen.src = menu.chosenDishes.plato.image;
+        imagen.classList.add("imagen-menu");
+
+        let nombre = document.createElement("p");
+        nombre.textContent = menu.chosenDishes.plato.name;
+
+        menuPrincipales.appendChild(imagen);
+        menuPrincipales.appendChild(nombre);
+
     } else {
         menuPrincipales.textContent = "Todavia no has elegido un plato";
     }
 
+
+    menuPostres.innerHTML = "";
+
     if (menu.chosenDishes.postre !== null) {
-        menuPostres.textContent = menu.chosenDishes.postre.name;
+
+        let imagen = document.createElement("img");
+        imagen.src = menu.chosenDishes.postre.image;
+        imagen.classList.add("imagen-menu");
+
+        let nombre = document.createElement("p");
+        nombre.textContent = menu.chosenDishes.postre.name;
+
+        menuPostres.appendChild(imagen);
+        menuPostres.appendChild(nombre);
+
     } else {
-        menuPostres.textContent = "Todavia no has elegido ningun postre";
+        menuPostres.textContent = "Todavia no has elegido un postre";
     }
 
+
+    menuBebidas.innerHTML = "";
+
     if (menu.chosenDishes.bebida !== null) {
-        menuBebidas.textContent = menu.chosenDishes.bebida.name;
+
+        let imagen = document.createElement("img");
+        imagen.src = menu.chosenDishes.bebida.image;
+        imagen.classList.add("imagen-menu");
+
+        let nombre = document.createElement("p");
+        nombre.textContent = menu.chosenDishes.bebida.name;
+
+        menuBebidas.appendChild(imagen);
+        menuBebidas.appendChild(nombre);
+
     } else {
-        menuBebidas.textContent = "Todavia no has elegido ninguna bebida";
+        menuBebidas.textContent = "Todavia no has elegido una bebida";
     }
 }
 

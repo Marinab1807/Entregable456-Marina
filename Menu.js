@@ -100,13 +100,14 @@ export class Menu {
     }
 
     buscarPlato(categoria, numero) {
-        for (let i = 0; i < this.allDishes[categoria].length; i++) {
-            if (this.allDishes[categoria][i].number === numero) {
-                return this.allDishes[categoria][i];
-            }
-        }
+        let platoEncontrado = null;
 
-        return null;
+        this.allDishes[categoria].forEach(function (plato) {
+            if (plato.number === numero) {
+                platoEncontrado == plato;
+            }
+        });
+        return platoEncontrado;
     }
 
     deleteMenu() {
